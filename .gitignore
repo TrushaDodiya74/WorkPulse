@@ -1,0 +1,20 @@
+# Node.js (frontend)
+node_modules/
+build/
+dist/
+
+# Python (backend)
+__pycache__/
+*.pyc
+venv/
+.env
+workpulse.db
+migrations/
+
+# VS Code
+.vscode/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
